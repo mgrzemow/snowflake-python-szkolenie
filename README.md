@@ -6,7 +6,7 @@ uruchamiasz z warehouse `TRAINING_WH` w swoim schemacie `TRAINING.USER_NN`.
 
 | Katalog | Moduł | Pliki |
 | --- | --- | --- |
-| `m1` | Model wykonania kodu w Snowflake | `m1_model_wykonania` (pokaz), `m1_cwiczenie` |
+| `m1` | Model wykonania kodu w Snowflake | `m1_model_wykonania` (pokaz), `m1_cwiczenie`, `m1_rozwiazania` |
 | `m2a` | Python funkcyjny: podstawy | `m2a_python`, `m2a_cwiczenia`, `m2a_rozwiazania` |
 | `m2b` | Python funkcyjny w Snowflake | `m2b_snowflake`, `m2b_cwiczenie`, `m2b_rozwiazanie` |
 | `m3` | Serializacja kodu i dekoratory | `m3_serializacja`, `m3_cwiczenie`, `m3_rozwiazania` |
